@@ -1,5 +1,6 @@
 use std::sync::Mutex;
 
+#[derive(Clone)]
 pub struct Message {
     pub id: u32,
     pub text: String,
