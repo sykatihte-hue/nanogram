@@ -1,0 +1,10 @@
+:root {
+  --bg-base: #0e1014;
+  --bg-panel: rgba(20, 23, 29, 0.82);
+  --bg-msg: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --text-primary: #e6e8ec;
+  --text-muted: #8b92a0;
+  --accent: #3d7a80;
+  --danger: #b85c5c;
+}
