@@ -8,8 +8,16 @@ pub struct Message {
     pub is_deleted: bool,
 }
 
-#[derive(Default)]
 pub struct AppState {
     pub ghost_mode: Mutex<bool>,
     pub messages: Mutex<Vec<Message>>,
+}
+
+impl Default for AppState {
+    fn default() -> Self {
+        Self {
+            ghost_mode: Mutex::new(false),
+            messages: Mutex::new(vec![Message { id: 1, text: "Test".into(), is_deleted: false }]),
+        }
+    }
 }
