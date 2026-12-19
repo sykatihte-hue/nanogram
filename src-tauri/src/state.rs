@@ -1,6 +1,7 @@
 use std::sync::Mutex;
+use serde::Serialize;
 
-#[derive(Clone)]
+#[derive(Clone, Serialize)]
 pub struct Message {
     pub id: u32,
     pub text: String,
